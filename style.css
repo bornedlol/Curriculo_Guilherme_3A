@@ -1,0 +1,82 @@
+@font-face {
+    font-family: "daisy";
+    src: url('./assets/JandaManateeBubble.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+.imagem{
+    max-width: 400px;
+    border-radius: 50%;
+    box-shadow: 0 4px 8px pink;
+}
+
+body {
+    font-family: "daisy";
+    background-color: #e4b0be; /* fundo escuro */
+    color: rgb(197, 115, 166); /* texto branco pra dar contraste */
+    margin: 0;
+    padding: 0;
+
+    a:link {
+        color: rgb(221, 136, 203);
+        background-color: transparent;
+        text-decoration: none;
+    }
+
+    a:visited {
+    color: rgb(192, 52, 145);
+    background-color: transparent;
+    text-decoration: none;
+    }
+
+    a:hover {
+    color: rgb(170, 139, 139);
+    background-color: transparent;
+    text-decoration: underline;
+    }
+
+    a:active {
+    color: yellow;
+    background-color: transparent;
+    text-decoration: underline;
+    }
+}
+
+.container {
+    max-width: 900px;
+    margin: 40px auto;
+    background-color: rgb(240, 226, 234);
+    padding: 30px;
+    box-shadow: 0 4px 10px rgb(179, 117, 170);
+    border-radius: 10px;
+}
+
+.header {
+    text-align:center;
+    margin-bottom: 20px;
+}
+.header p{
+    margin: 2px 0;
+    color: rgb(223, 144, 210);
+}
+h2 {
+    color: rgb(228, 156, 186);
+    border-bottom: 2px solid rgb(231, 183, 217);
+    padding-bottom: 5px;
+    margin-top: 30px;
+}
+
+li{
+    text-align: justify;
+    line-height:1.6;
+}
+
+ul{
+    list-style: none;
+    padding: 0;
+}
+
+ul li::before{
+    content: "⊹₊˚ "
+}
